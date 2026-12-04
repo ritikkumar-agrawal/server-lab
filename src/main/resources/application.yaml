@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: lift-design
+
+projects:
+  raft:
+    enabled: true
