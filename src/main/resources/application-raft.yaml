@@ -1,0 +1,5 @@
+projects:
+  kafka:
+    enabled: false
+  raft:
+    enabled: true

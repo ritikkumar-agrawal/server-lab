@@ -1,0 +1,8 @@
+embedded-cdc:
+  hostname: ${SHOP_CDC_HOST:localhost}
+  port: ${SHOP_CDC_PORT:5433}
+  database: ${SHOP_CDC_DATABASE:shop}
+  username: ${SHOP_DB_USER:postgres}
+  password: ${SHOP_DB_PASSWORD:}
+  offset-file: ${SHOP_CDC_OFFSET_FILE:./.local/kafka-cdc/offsets.dat}
+  slot: ${SHOP_CDC_SLOT:java_shop_products}
